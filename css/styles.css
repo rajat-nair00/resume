@@ -1,0 +1,195 @@
+/* General Styles */
+body {
+    background-color: #747170;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styling */
+header {
+    background-color: #333;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    height: 50px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+/* Section Styling */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #222;
+}
+
+/* Flex container */
+.sec {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    font-size: 28px;
+    padding: 20px;
+    color: #e2cdcd;
+}
+
+/* Common box styles */
+.sec > img,
+.sec > p,
+.sec > h2,
+.sec > ul {
+    flex: 1 1 300px;
+    max-width: 500px;
+    background-color: #00796b;
+    padding: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Profile image: stack image + title vertically */
+#profile-section .sec {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#profile-section img {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:black;
+    object-fit: cover;
+}
+
+#profile-section h2 {
+    margin-top: 10px;
+    background-color: #00796b;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: fit-content;      
+    max-width: 600px;
+    max-height: 80px;        
+    color: #fff;
+    text-align: center;
+}
+
+#profile-section h1 {
+    font-family: sans-serif;
+    margin-top: 10px;
+    background-color: #00796b;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: fit-content;      
+    max-width: 600px;
+    max-height: 80px;        
+    color: #fff;
+    text-align: center;
+    justify-items: center;
+}
+
+/* Match height for About and Contact */
+#about-section .sec,
+#contact-section .sec {
+    align-items: stretch;
+}
+
+#about-section .sec > *,
+#contact-section .sec > * {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Project Section: let content grow naturally */
+#project-section .sec {
+    flex-direction: column;
+    align-items: center;
+}
+
+#project-section ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    text-align: left;
+    font-size: 16px;
+    color: #fff;
+    background-color: #00796b;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#project-section ul ul {
+    list-style-type: circle;
+    padding-left: 20px;
+}
+
+#project-section li > strong {
+    font-size: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #header-section {
+        display: none;
+    }
+
+    #mobile-section {
+        display: flex;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #333;
+    }
+
+    nav a {
+        padding: 10px;
+        border-top: 1px solid #444;
+    }
+
+    #hamburger-btn {
+        display: block;
+    }
+
+    .sec {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (min-width: 769px) {
+    #mobile-section {
+        display: none;
+    }
+}
+
+
+
+
